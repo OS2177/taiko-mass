@@ -1,10 +1,5 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "redirects": [
-    { "source": "/ima-test", "destination": "https://ima-theta.vercel.app/ima-test/", "permanent": false },
-    { "source": "/ima-test/", "destination": "https://ima-theta.vercel.app/ima-test/", "permanent": false },
-    { "source": "/ima-test/:path+", "destination": "https://ima-theta.vercel.app/ima-test/:path+", "permanent": false }
-  ],
   "rewrites": [
     { "source": "/kosmo", "destination": "https://kosmo-eight.vercel.app/kosmo/" },
     { "source": "/kosmo/", "destination": "https://kosmo-eight.vercel.app/kosmo/" },
