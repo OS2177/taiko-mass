@@ -18,6 +18,9 @@
     { "source": "/scout", "destination": "https://scout-jacks-projects-c70442ed.vercel.app/scout/" },
     { "source": "/scout/", "destination": "https://scout-jacks-projects-c70442ed.vercel.app/scout/" },
     { "source": "/scout/:path+", "destination": "https://scout-jacks-projects-c70442ed.vercel.app/scout/:path+" },
+    { "source": "/ima-test", "destination": "https://ima-theta.vercel.app/ima-test/" },
+    { "source": "/ima-test/", "destination": "https://ima-theta.vercel.app/ima-test/" },
+    { "source": "/ima-test/:path+", "destination": "https://ima-theta.vercel.app/ima-test/:path+" },
     { "source": "/taiko-mass", "destination": "/taiko-mass/index.html" },
     { "source": "/((?!assets/|img/|taiko-mass/|.*\\..*).*)", "destination": "/index.html" }
   ],
