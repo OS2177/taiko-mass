@@ -56,9 +56,10 @@ export const BUILDS: Build[] = [
     access: 'By invitation',
 
     about: [
-      'REMIX is a place for projects and tools that grow with the people using them. You bring something unfinished: an idea, a problem, a piece of research, a business. REMIX keeps it current with what technology can now do and turns it into something you actually build.',
-      'Every person gets their own space. Work is built together in the workshop, then handed over: the space is theirs, in their words, and the studio has no way in.',
-      'REMIX is where the other builds on this page started, and where the next ones will.',
+      "REMIX is a platform designed to make AI accessible to everyone.",
+      "Share your ideas and visions for the future, or explore a growing library of applications and products that can become part of your personal or professional ecosystem.",
+      "Through MCP connectivity, bring your own agents, explore new possibilities and turn your ideas into reality.",
+      "Together, we can build a more intelligent world.",
     ],
     facts: [
       ['Kind', 'Personal intelligent environment'],
@@ -81,8 +82,9 @@ export const BUILDS: Build[] = [
     access: 'The kitchen is by request',
 
     about: [
-      'KOSMO is the kitchen app of a restaurant in Belgium: its recipes, its seasons, its proteins and costings, and a chat that only knows the kitchen tables and nothing else.',
-      'Built with the cook, at the pass, around the way the kitchen already works.',
+      "KOSMO is a creative culinary workspace designed for cafés, restaurants and passionate home cooks to explore, develop and refine ingredients, components, dishes and menus.",
+      "Dive deeper into the development process, reconnect with the seasons, explore sauces, ferments and the techniques behind them, and imagine new ways of preparing and experiencing food.",
+      "MCP-compatible, KOSMO allows you to connect your own agents, extending your knowledge and supporting your exploration of food science, nutrition and culinary creativity.",
     ],
     facts: [
       ['Kind', 'Restaurant operations'],
@@ -128,8 +130,8 @@ export const BUILDS: Build[] = [
     access: 'By request',
 
     about: [
-      'DEPLOY is where a film is written, shot with the best video models of the moment and cut: stills, takes, a sampler, an archive room for research.',
-      'The first short film came out of it in November 2026. A feature-length documentary is in research.',
+      "DEPLOY is your AI-assisted film studio. From the script to the director's chair, develop, produce and publish your creative projects within a single environment.",
+      "Built to connect with your personal or professional ecosystem through MCP, DEPLOY offers agentic support throughout the creation, production and launch of your projects.",
     ],
     facts: [
       ['Kind', 'Film tooling'],
@@ -152,8 +154,9 @@ export const BUILDS: Build[] = [
     access: 'By request',
 
     about: [
-      'Mojima is a writing space for deeper thinking, clearer expression and a more intentional you. A studio for the writing itself and a tour of what it can hold.',
-      'It began as a build for one writer and keeps that scale: one person, their words, nothing in the way.',
+      "Mojima is a quiet space for writing and structuring your creative projects, from screenplays to full-length novels.",
+      "A writing suite that is MCP-compatible, so you can connect it to your own ecosystem and have agentic support throughout your creative process.",
+      "A space to think, write, explore and organise. Your intelligent creative workspace.",
     ],
     facts: [
       ['Kind', 'Writing environment'],
@@ -173,7 +176,8 @@ export const BUILDS: Build[] = [
     url: 'https://iaos21.com/lisa/',
 
     about: [
-      'A new home for the Make Life Less Difficult podcast and the work around it: coaching, training, facilitation, story retreats. Nearly three hundred conversations, a portrait wall, a player that follows you through the site.',
+      "An exploratory digital home for the Make Life Less Difficult podcast and the work surrounding it: coaching, training, facilitation and story retreats.",
+      "Nearly three hundred conversations, a portrait wall and an integrated audio player that accompanies you as you explore the site.",
     ],
     facts: [
       ['Kind', 'Editorial site'],
@@ -195,8 +199,8 @@ export const BUILDS: Build[] = [
     access: 'Native app, not public yet',
 
     about: [
-      'AEON is a native music workstation: a sound lab with an effects rack, drums, keys with an FM engine, an arranger, a performance surface, four decks and a mixer. Built in C++ with a phone companion for playing it from across the room.',
-      'A first version runs on the desktop and is being tested by hand. The screens here are from it.',
+      "AEON is a native music workstation and creative sound lab, featuring an effects rack, drums, keys with an FM synthesis engine, an arranger, a performance surface, four decks and a mixer.",
+      "Built in C++, with a companion for phone and tablet, AEON is an environment for exploring, creating and performing music.",
     ],
     facts: [
       ['Kind', 'Music software'],
@@ -216,7 +220,9 @@ export const BUILDS: Build[] = [
     url: 'https://vix-eight.vercel.app',
 
     about: [
-      'A site, login and receivables view for a paper-trading coach and his supplies shop. Built live, with him watching.',
+      "An exploratory website and back-office environment for a paper-trading company and its associated supplies shop.",
+      "Featuring a public-facing website, authenticated access and a receivables management interface.",
+      "Built live, inside REMIX.",
     ],
     facts: [
       ['Kind', 'Site and back office'],
@@ -312,8 +318,9 @@ export const BUILDS: Build[] = [
     views: [img('chip.webp'), img('chip-v1.webp'), img('chip-v2.webp')],
     url: 'https://remix.iaos21.com/chip',
     about: [
-      'CHIP is our architecture for running agents: a map of who is working on what, a world state they share, and a security layer for the machine they run on.',
-      'The first experiments ran in late 2026. The pictures are design boards; nothing here is production autonomy.',
+      "CHIP is an intelligent execution architecture designed to coordinate multiple autonomous agents within a shared environment.",
+      "A complete matrix of agents, their responsibilities, activities, shared world state and memory, governed by permissions, verification and an integrated security architecture.",
+      "CHIP provides the foundations for a coordinated, accountable and secure agentic ecosystem.",
     ],
     facts: [
       ['Kind', 'Agent architecture'],
