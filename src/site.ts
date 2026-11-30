@@ -71,7 +71,7 @@ export const closing = {
 // About Jack, in his words. Change the lines here; nothing else writes about him.
 export const about = {
   eyebrow: 'About',
-  title: 'Every build is an opportunity to imagine of a more beautiful human experience.',
+  title: 'Every build is an opportunity to imagine a more beautiful human experience.',
   paragraphs: [
     'Hi, welcome to iaos21.',
     'A small, independent build studio based in West Flanders, working with AI and guided by a simple intention: to create digital spaces, tools and experiences built around the people who will use them.',
