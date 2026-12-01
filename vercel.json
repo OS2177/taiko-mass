@@ -18,6 +18,8 @@
     { "source": "/scout", "destination": "https://scout-jacks-projects-c70442ed.vercel.app/scout/" },
     { "source": "/scout/", "destination": "https://scout-jacks-projects-c70442ed.vercel.app/scout/" },
     { "source": "/scout/:path+", "destination": "https://scout-jacks-projects-c70442ed.vercel.app/scout/:path+" },
+    { "source": "/jobs", "destination": "https://scout-jacks-projects-c70442ed.vercel.app/jobs" },
+    { "source": "/jobs/:path+", "destination": "https://scout-jacks-projects-c70442ed.vercel.app/jobs/:path+" },
     { "source": "/taiko-mass", "destination": "/taiko-mass/index.html" },
     { "source": "/((?!assets/|img/|taiko-mass/|.*\\..*).*)", "destination": "/index.html" }
   ],
